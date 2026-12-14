@@ -1,0 +1,31 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>function expression</title>
+</head>
+<body>
+    <label id="mylabel">0</label>
+    <button id="decreasebutton" onclick="decreasecount()">decrease</button>
+     <button id="increasebutton" onclick="increasecount()">increase</button>
+
+     <script>
+
+        let count=0;
+        function increasecount(){
+            count+=1;
+            document.getElementById("mylabel").innerHTML=count;
+        }
+         function decreasecount(){
+            count-=1;
+            document.getElementById("mylabel").innerHTML=count;
+        }
+
+
+
+
+      
+     </script>
+</body>
+
+</html>
